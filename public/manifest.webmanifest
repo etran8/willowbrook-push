@@ -1,0 +1,21 @@
+{
+  "name": "Willowbrook Family Dental",
+  "short_name": "Willowbrook Dental",
+  "description": "Gentle, modern family and cosmetic dentistry in Fairview Heights, OH.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#193e3a",
+  "icons": [
+    {
+      "src": "/icon",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-icon",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
