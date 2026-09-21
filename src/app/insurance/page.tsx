@@ -68,7 +68,7 @@ export default function InsurancePage() {
       </Section>
 
       <Section className="bg-brand-950 text-white">
-        <Eyebrow>No Insurance? No Problem</Eyebrow>
+        <Eyebrow tone="light">No Insurance? No Problem</Eyebrow>
         <h2 className="text-3xl font-bold sm:text-4xl">Financing & Membership Options</h2>
         <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
           {financingOptions.map((option) => (

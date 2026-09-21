@@ -16,11 +16,16 @@
     @apply bg-white text-brand-950 antialiased;
   }
 
+  /* Headings intentionally don't force a text color here — they inherit it
+     from their container instead. `body` below sets brand-950 as the page
+     default, so headings on a light background stay dark automatically;
+     headings inside a dark section (e.g. `text-white` on the section/div)
+     correctly inherit white rather than being forced dark-on-dark. */
   h1,
   h2,
   h3,
   h4 {
-    @apply font-serif text-brand-950;
+    @apply font-serif;
   }
 
   ::selection {

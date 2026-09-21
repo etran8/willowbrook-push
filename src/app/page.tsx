@@ -170,7 +170,7 @@ export default function HomePage() {
       <Section className="bg-brand-950 text-white">
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2">
           <div>
-            <Eyebrow>Insurance & Financing</Eyebrow>
+            <Eyebrow tone="light">Insurance & Financing</Eyebrow>
             <h2 className="text-3xl font-bold sm:text-4xl">
               We Work With Most Major Insurance Plans
             </h2>
