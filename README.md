@@ -130,13 +130,29 @@ git push -u origin main
 
 ## Security Notes
 
-`npm audit` currently flags a handful of advisories bundled under the installed Next.js
-14.2.x line (WebSocket-upgrade SSRF, custom-server request forgery, Pages Router i18n
-middleware bypass, and an Image Optimization API RCE tied to AVIF handling). This project
-doesn't use a custom server, i18n routing, or WebSocket upgrades, and AVIF output is
-explicitly disabled in `next.config.mjs` (`images.formats`) as a mitigation for the last one.
-Before a real production launch, run `npm audit` again and consider upgrading to the latest
-Next.js major version, testing thoroughly since that is a breaking change from this template.
+`npm audit` currently flags several advisories against the installed Next.js 14.2.x line —
+this list has grown since the project was first built, as new CVEs are disclosed against
+Next.js over time (DoS via Server Actions and the Image Optimizer, cache poisoning,
+request smuggling in rewrites, and a couple of RCEs tied to AVIF/SVG handling in the Image
+Optimization API, among others). Two unrelated moderate/critical advisories (`cross-spawn`,
+`source-map-js`, both build-tooling dependencies, not shipped to the browser) were already
+patched here with a non-breaking `npm audit fix`.
+
+This project doesn't use a custom server, i18n routing, or WebSocket upgrades, which rules
+out several of the remaining advisories' attack paths, and AVIF/SVG output is not enabled in
+`next.config.mjs` (`images.formats`, and `dangerouslyAllowSVG` is left unset), which covers
+the two RCEs tied to those formats. That said, the remaining list is long enough, and
+includes enough server-side DoS/cache-poisoning issues, that **upgrading to a current Next.js
+major version before any real production launch is a genuine recommendation, not just a
+formality** — re-run `npm audit` for the current list, and budget real testing time since a
+major-version bump (the fix tool currently offers Next.js 16) changes some App Router APIs.
+
+## Keeping Dependencies Current
+
+Because JavaScript's ecosystem moves fast, run `npm outdated` and `npm audit` again before
+any new deploy if time has passed since you last pulled this code — new advisories get
+disclosed against even actively-maintained packages regularly, and this isn't a one-time
+checklist item.
 
 ## Content Notes
 
