@@ -26,6 +26,8 @@ export const practice = {
     "https://maps.google.com/maps?q=482+Maple+Grove+Lane+Fairview+Heights+OH+44890&t=&z=14&ie=UTF8&iwloc=&output=embed",
   mapsLinkHref:
     "https://www.google.com/maps/search/?api=1&query=482+Maple+Grove+Lane+Fairview+Heights+OH+44890",
+  // Stock photo placeholder. To use your own: put a file at
+  // public/images/practice/front-desk.jpg, then change this to "/images/practice/front-desk.jpg".
   heroImage:
     "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?q=80&w=1600&auto=format&fit=crop",
   social: {
@@ -70,6 +72,9 @@ export const services: Service[] = [
     shortName: "General",
     summary:
       "Routine cleanings, exams, and preventive care to keep small problems from becoming big ones.",
+    // Stock photo placeholder. To use your own: put a file at
+    // public/images/services/general-dentistry.jpg, then change this to
+    // "/images/services/general-dentistry.jpg".
     heroImage:
       "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=1600&auto=format&fit=crop",
     icon: "tooth",
@@ -130,6 +135,9 @@ export const services: Service[] = [
     shortName: "Cosmetic",
     summary:
       "Whitening, veneers, and smile makeovers designed around how you actually want to look and feel.",
+    // Stock photo placeholder. To use your own: put a file at
+    // public/images/services/cosmetic-dentistry.jpg, then change this to
+    // "/images/services/cosmetic-dentistry.jpg".
     heroImage:
       "https://images.unsplash.com/photo-1677026010083-78ec7f1b84ed?q=80&w=1600&auto=format&fit=crop",
     icon: "sparkles",
@@ -185,6 +193,9 @@ export const services: Service[] = [
     shortName: "Implants",
     summary:
       "A permanent, natural-feeling replacement for missing teeth — from a single tooth to a full arch.",
+    // Stock photo placeholder. To use your own: put a file at
+    // public/images/services/dental-implants.jpg, then change this to
+    // "/images/services/dental-implants.jpg".
     heroImage:
       "https://images.unsplash.com/photo-1593022356769-11f762e25ed9?q=80&w=1600&auto=format&fit=crop",
     icon: "implant",
@@ -240,6 +251,9 @@ export const services: Service[] = [
     shortName: "Emergency",
     summary:
       "Same-day emergency appointments for toothaches, breaks, and injuries — call and we'll get you in.",
+    // Stock photo placeholder. To use your own: put a file at
+    // public/images/services/emergency-dentistry.jpg, then change this to
+    // "/images/services/emergency-dentistry.jpg".
     heroImage:
       "https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=1600&auto=format&fit=crop",
     icon: "emergency",
@@ -309,6 +323,9 @@ export const doctors: Doctor[] = [
     name: "Dr. Amara Whitfield",
     credentials: "DDS",
     role: "Founder & Lead Dentist",
+    // Stock photo placeholder. To use a real headshot: put a file at
+    // public/images/doctors/whitfield.jpg, then change this to
+    // "/images/doctors/whitfield.jpg".
     photo:
       "https://images.unsplash.com/photo-1659353888906-adb3e0041693?q=80&w=1200&auto=format&fit=crop",
     bio: "Dr. Whitfield founded Willowbrook Family Dental in 2009 with a simple goal: make the dentist a place families don't dread. She focuses on preventive care and restorative dentistry, and still personally calls patients the evening after a bigger procedure to check in.",
@@ -328,6 +345,8 @@ export const doctors: Doctor[] = [
     name: "Dr. Marcus Chen",
     credentials: "DDS",
     role: "General & Restorative Dentistry",
+    // Stock photo placeholder. To use a real headshot: put a file at
+    // public/images/doctors/chen.jpg, then change this to "/images/doctors/chen.jpg".
     photo:
       "https://images.unsplash.com/photo-1678940805950-73f2127f9d4e?q=80&w=1200&auto=format&fit=crop",
     bio: "Dr. Chen joined Willowbrook in 2015 after practicing in Columbus for six years. He has a particular interest in same-day crowns and gentle care for anxious patients, and is fluent in Mandarin.",
@@ -343,6 +362,9 @@ export const doctors: Doctor[] = [
     name: "Dr. Priya Nandakumar",
     credentials: "DMD",
     role: "Cosmetic & Implant Dentistry",
+    // Stock photo placeholder. To use a real headshot: put a file at
+    // public/images/doctors/nandakumar.jpg, then change this to
+    // "/images/doctors/nandakumar.jpg".
     photo:
       "https://images.unsplash.com/photo-1623854767648-e7bb8009f0db?q=80&w=1200&auto=format&fit=crop",
     bio: "Dr. Nandakumar leads our cosmetic and implant practice, with advanced training in full-arch restoration and smile design. She believes a treatment plan should always start with what the patient actually wants their smile to look and feel like.",
@@ -548,6 +570,9 @@ export const blogPosts: BlogPost[] = [
     authorSlug: "amara-whitfield",
     category: "Prevention",
     readTime: "4 min read",
+    // Stock photo placeholder. To use your own: put a file at
+    // public/images/blog/five-tips-healthier-smile.jpg, then change this to
+    // "/images/blog/five-tips-healthier-smile.jpg".
     coverImage:
       "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?q=80&w=1600&auto=format&fit=crop",
     content: [
@@ -570,6 +595,9 @@ export const blogPosts: BlogPost[] = [
     authorSlug: "marcus-chen",
     category: "First Visit",
     readTime: "3 min read",
+    // Stock photo placeholder. To use your own: put a file at
+    // public/images/blog/what-to-expect-first-visit.jpg, then change this to
+    // "/images/blog/what-to-expect-first-visit.jpg".
     coverImage:
       "https://images.unsplash.com/photo-1667133295315-820bb6481730?q=80&w=1600&auto=format&fit=crop",
     content: [
@@ -592,6 +620,9 @@ export const blogPosts: BlogPost[] = [
     authorSlug: "priya-nandakumar",
     category: "Restorative",
     readTime: "5 min read",
+    // Stock photo placeholder. To use your own: put a file at
+    // public/images/blog/dental-implants-vs-bridges.jpg, then change this to
+    // "/images/blog/dental-implants-vs-bridges.jpg".
     coverImage:
       "https://images.unsplash.com/photo-1593022356769-11f762e25ed9?q=80&w=1600&auto=format&fit=crop",
     content: [
@@ -615,6 +646,9 @@ export const blogPosts: BlogPost[] = [
     authorSlug: "amara-whitfield",
     category: "Emergencies",
     readTime: "4 min read",
+    // Stock photo placeholder. To use your own: put a file at
+    // public/images/blog/handling-dental-emergency.jpg, then change this to
+    // "/images/blog/handling-dental-emergency.jpg".
     coverImage:
       "https://images.unsplash.com/photo-1602932213623-cc17e9541bb4?q=80&w=1600&auto=format&fit=crop",
     content: [
